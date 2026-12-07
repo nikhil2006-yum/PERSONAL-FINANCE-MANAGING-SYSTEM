@@ -1,5 +1,11 @@
 # 💰 Personal Finance Manager
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57-undefined?style=for-the-badge" alt="Database-SQLite-003B57">
+  <img src="https://img.shields.io/badge/Interface-CLI-536878-undefined?style=for-the-badge" alt="Interface-CLI-536878">
+</p>
+
 A simple command-line based **Personal Finance Manager** built using **Python** and **SQLite3**.  
 This project helps users manage their income and expenses efficiently through a menu-driven interface.
 
